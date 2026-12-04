@@ -70,6 +70,7 @@ Here are some of my projects
 - 🤖 AI Chatbot Project (coming soon)
 - 📋 To-Do List App (coming soon)
 - 🔧 Automation Scripts (coming soon)
+- DeepSeek Code Scan.. Check it out here: [Agensi] (https://www.agensi.io/skills/deep-seek)
 
 ---
 

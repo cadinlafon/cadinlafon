@@ -1,0 +1,71 @@
+# Refreshes the CodeForge profile once a day:
+#   1. rebuilds the SVGs that come from data/profile.json
+#   2. pulls live numbers from the GitHub API (stats, languages, activity, latest commits/releases)
+#   3. regenerates the contribution snake (output/snake.svg + output/snake-light.svg)
+#   4. commits only if something changed
+# Uses the built-in GITHUB_TOKEN only: no secrets to set up.
+# No commit loop: pushes made with GITHUB_TOKEN never trigger workflows.
+name: Profile update
+
+on:
+  schedule:
+    - cron: "17 7 * * *" # daily, 07:17 UTC (off the hour to avoid the busy top-of-hour queue)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - ".github/workflows/profile-update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Build assets from data/profile.json
+        run: node scripts/build-static.mjs
+
+      - name: Refresh live GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-live.mjs
+
+      - name: Generate contribution snake
+        # A failed snake run keeps yesterday's snake instead of failing the whole update.
+        continue-on-error: true
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            output/snake.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#161b33,#0e3a5c,#0b6a9c,#1597d6,#22d3ee
+            output/snake-light.svg?palette=github-light&color_snake=#2f81f7&color_dots=#ebedf0,#bfe4f7,#7cc6ef,#3b9ee6,#2f81f7
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p output
+          git add README.md assets output
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "chore(profile): daily refresh [skip ci]"
+          git pull --rebase --autostash
+          git push

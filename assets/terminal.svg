@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="342" viewBox="0 0 880 342" role="img" aria-label="$ currently_building — LaFon Page Studio: visual editor, publishing, custom domains (active); Centre Floor: live classes, recordings, member tools (active); Moneta: growing Email Sync into a multi-tenant platform (active); Deep Seek: sharper checks and audit reports (iterating); AI &amp; automation: agents, tool calling, workflows (exploring)">
+<title>$ currently_building — LaFon Page Studio: visual editor, publishing, custom domains (active); Centre Floor: live classes, recordings, member tools (active); Moneta: growing Email Sync into a multi-tenant platform (active); Deep Seek: sharper checks and audit reports (iterating); AI &amp; automation: agents, tool calling, workflows (exploring)</title>
+<defs>
+    <linearGradient id="t-brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="t-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1530"/><stop offset="1" stop-color="#050814"/>
+    </linearGradient>
+    <pattern id="t-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1c2b52" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <filter id="t-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<rect x="0.5" y="0.5" width="879" height="341" rx="16" fill="url(#t-panel)" stroke="#1c2b52"/>
+
+
+<rect x="0.5" y="0.5" width="879" height="40" rx="16" fill="#0a1024"/>
+<rect x="0.5" y="24" width="879" height="17" fill="#0a1024"/>
+<line x1="0" y1="40.5" x2="880" y2="40.5" stroke="#1c2b52"/>
+<circle cx="26" cy="20" r="6" fill="#ff5f57"/><circle cx="46" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/>
+<text x="440" y="25" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#55658a">cadin@codeforge: ~</text>
+<clipPath id="tc"><rect x="34" y="40" height="40" width="0"><animate attributeName="width" from="0" to="184" dur="0.7s" fill="freeze" calcMode="discrete" values="0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180"/></rect></clipPath>
+<text clip-path="url(#tc)" x="36" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#34d399">$ currently_building</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.3s" fill="freeze"/>
+  <text x="36" y="92" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">▸</text>
+  <text x="60" y="92" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" fill="#e6edf7">LaFon Page Studio</text>
+  <text x="300" y="92" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">visual editor, publishing, custom domains</text>
+  <text x="844" y="92" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#22d3ee">[active]</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.25s" dur="0.3s" fill="freeze"/>
+  <text x="36" y="128" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">▸</text>
+  <text x="60" y="128" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" fill="#e6edf7">Centre Floor</text>
+  <text x="300" y="128" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">live classes, recordings, member tools</text>
+  <text x="844" y="128" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#22d3ee">[active]</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.60s" dur="0.3s" fill="freeze"/>
+  <text x="36" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">▸</text>
+  <text x="60" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" fill="#e6edf7">Moneta</text>
+  <text x="300" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">growing Email Sync into a multi-tenant platform</text>
+  <text x="844" y="164" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#22d3ee">[active]</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.95s" dur="0.3s" fill="freeze"/>
+  <text x="36" y="200" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">▸</text>
+  <text x="60" y="200" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" fill="#e6edf7">Deep Seek</text>
+  <text x="300" y="200" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">sharper checks and audit reports</text>
+  <text x="844" y="200" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#38bdf8">[iterating]</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.30s" dur="0.3s" fill="freeze"/>
+  <text x="36" y="236" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">▸</text>
+  <text x="60" y="236" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" fill="#e6edf7">AI &amp; automation</text>
+  <text x="300" y="236" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">agents, tool calling, workflows</text>
+  <text x="844" y="236" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#818cf8">[exploring]</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="2.75s" dur="0.2s" fill="freeze"/>
+  <text x="36" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#34d399">$</text>
+  <rect x="52" y="276" width="9" height="18" fill="#22d3ee">
+    <animate attributeName="opacity" dur="1s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.5"/></rect></g>
+</svg>

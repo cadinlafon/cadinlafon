@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Most-used languages: JavaScript 53.7%, TypeScript 32.3%, Kotlin 8.6%, CSS 2.6%, Python 1.8%, C++ 0.4%, Other 0.5%">
+<title>Most-used languages: JavaScript 53.7%, TypeScript 32.3%, Kotlin 8.6%, CSS 2.6%, Python 1.8%, C++ 0.4%, Other 0.5%</title>
+<defs>
+    <linearGradient id="lg-brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="lg-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1530"/><stop offset="1" stop-color="#050814"/>
+    </linearGradient>
+    <pattern id="lg-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1c2b52" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <filter id="lg-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<rect x="0.5" y="0.5" width="879" height="259" rx="16" fill="url(#lg-panel)" stroke="#1c2b52"/>
+<rect x="0.5" y="0.5" width="879" height="259" rx="16" fill="url(#lg-grid)" opacity="0.5"/>
+<text x="28" y="40" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#22d3ee">MOST-USED LANGUAGES</text>
+<text x="852" y="40" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#55658a">by code size · public repos</text>
+<clipPath id="lgc"><rect x="28" y="58" width="0" height="14" rx="7"><animate attributeName="width" to="824" dur="1.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" values="0;824"/></rect></clipPath>
+<rect x="28" y="58" width="824" height="14" rx="7" fill="#0a1024"/>
+<g clip-path="url(#lgc)"><rect x="28" y="58" width="442.7" height="14" fill="#f1e05a"/><rect x="470.7" y="58" width="266.4" height="14" fill="#3178c6"/><rect x="737.1" y="58" width="71" height="14" fill="#A97BFF"/><rect x="808.1" y="58" width="21.4" height="14" fill="#663399"/><rect x="829.5" y="58" width="14.7" height="14" fill="#3572A5"/><rect x="844.2" y="58" width="3.7" height="14" fill="#f34b7d"/><rect x="847.9" y="58" width="4.1" height="14" fill="#55658a"/></g>
+<circle cx="34" cy="103" r="6" fill="#f1e05a"/>
+  <text x="50" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#e6edf7">JavaScript</text>
+  <text x="420" y="108" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">53.7%</text>
+<circle cx="452" cy="103" r="6" fill="#3178c6"/>
+  <text x="468" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#e6edf7">TypeScript</text>
+  <text x="838" y="108" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">32.3%</text>
+<circle cx="34" cy="135" r="6" fill="#A97BFF"/>
+  <text x="50" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#e6edf7">Kotlin</text>
+  <text x="420" y="140" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">8.6%</text>
+<circle cx="452" cy="135" r="6" fill="#663399"/>
+  <text x="468" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#e6edf7">CSS</text>
+  <text x="838" y="140" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">2.6%</text>
+<circle cx="34" cy="167" r="6" fill="#3572A5"/>
+  <text x="50" y="172" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#e6edf7">Python</text>
+  <text x="420" y="172" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">1.8%</text>
+<circle cx="452" cy="167" r="6" fill="#f34b7d"/>
+  <text x="468" y="172" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#e6edf7">C++</text>
+  <text x="838" y="172" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">0.4%</text>
+<circle cx="34" cy="199" r="6" fill="#55658a"/>
+  <text x="50" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#e6edf7">Other</text>
+  <text x="420" y="204" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">0.5%</text>
+</svg>

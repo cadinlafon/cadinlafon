@@ -1,0 +1,361 @@
+{
+  "username": "cadinlafon",
+  "timezone": "America/Los_Angeles",
+  "typing": [
+    "Software Developer",
+    "AI & Automation Explorer",
+    "Full-Stack Builder",
+    "Technology Enthusiast",
+    "Creating Something Awesome"
+  ],
+  "projects": [
+    {
+      "name": "LaFon Page Studio",
+      "slug": "lafon-page-studio",
+      "repo": "lafon-web-studio",
+      "mark": "PS",
+      "description": "Drag-and-drop website builder that publishes static sites to Cloudflare's edge, with custom domains.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "CF Workers",
+        "Firebase"
+      ],
+      "status": "Active",
+      "statusKind": "active",
+      "demo": "https://lafondevpages.web.app"
+    },
+    {
+      "name": "Centre Floor",
+      "slug": "centre-floor",
+      "repo": "centre-floor-app",
+      "mark": "CF",
+      "description": "Member and admin apps for a fitness studio: live video classes, recordings, video library and chat.",
+      "stack": [
+        "React",
+        "Firebase",
+        "LiveKit",
+        "Backblaze B2",
+        "Netlify"
+      ],
+      "status": "Active",
+      "statusKind": "active",
+      "demo": "https://centerfloorfitness.web.app"
+    },
+    {
+      "name": "PF Audio",
+      "slug": "pf-audio",
+      "repo": "sermon-audio-app",
+      "mark": "PF",
+      "description": "Sermon streaming PWA for Palouse Fellowship with listening history, search and analytics.",
+      "stack": [
+        "React",
+        "Vite",
+        "Firebase",
+        "PWA",
+        "Kotlin"
+      ],
+      "status": "v2.0 released",
+      "statusKind": "released",
+      "demo": "https://app.palousefellowship.com"
+    },
+    {
+      "name": "Moneta Email Sync",
+      "slug": "moneta-email-sync",
+      "repo": "Moneta-Email-Sync",
+      "mark": "ME",
+      "description": "Cloudflare Worker that reads bank and payment emails and uses Workers AI to turn them into transactions.",
+      "stack": [
+        "TypeScript",
+        "CF Workers",
+        "Workers AI",
+        "Hono"
+      ],
+      "status": "Open source",
+      "statusKind": "open"
+    },
+    {
+      "name": "Deep Seek",
+      "slug": "deep-seek",
+      "repo": "deep-seek-skill",
+      "mark": "DS",
+      "description": "Evidence-first code auditing skill for AI coding agents: maps, checks and verifies before it reports.",
+      "stack": [
+        "Python",
+        "Agent Skills",
+        "Security"
+      ],
+      "status": "Open source · MIT",
+      "statusKind": "open",
+      "demo": "https://www.agensi.io/skills/deep-seek",
+      "demoLabel": "Agensi listing"
+    },
+    {
+      "name": "PayPilot",
+      "slug": "paypilot",
+      "repo": "paypilot",
+      "mark": "PP",
+      "description": "Business dashboard for PayPal merchants: invoices, payment links, analytics and an AI assistant.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Firebase",
+        "PayPal API"
+      ],
+      "status": "In development",
+      "statusKind": "dev"
+    },
+    {
+      "name": "NEXUS OS",
+      "slug": "nexus-os",
+      "repo": "NexusOS",
+      "mark": "NX",
+      "description": "School platform where your role opens StudentOS or ClassroomOS, with Firebase sign-in.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Firebase",
+        "C++"
+      ],
+      "status": "Prototype",
+      "statusKind": "proto"
+    },
+    {
+      "name": "LaFon Dev Studios",
+      "slug": "lafon-dev-studios",
+      "repo": "lafondevstudios.github.io",
+      "mark": "LD",
+      "description": "Website for LaFon Dev Studios, my independent studio for web apps, tools and automation.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "GitHub Pages"
+      ],
+      "status": "Live",
+      "statusKind": "released",
+      "demo": "https://cadinlafon.github.io/lafondevstudios.github.io/"
+    }
+  ],
+  "building": [
+    {
+      "name": "LaFon Page Studio",
+      "note": "visual editor, publishing, custom domains",
+      "status": "active"
+    },
+    {
+      "name": "Centre Floor",
+      "note": "live classes, recordings, member tools",
+      "status": "active"
+    },
+    {
+      "name": "Moneta",
+      "note": "growing Email Sync into a multi-tenant platform",
+      "status": "active"
+    },
+    {
+      "name": "Deep Seek",
+      "note": "sharper checks and audit reports",
+      "status": "iterating"
+    },
+    {
+      "name": "AI & automation",
+      "note": "agents, tool calling, workflows",
+      "status": "exploring"
+    }
+  ],
+  "stack": [
+    {
+      "group": "Frontend",
+      "items": [
+        [
+          "HTML",
+          "H5",
+          "#e34f26"
+        ],
+        [
+          "CSS",
+          "C3",
+          "#2965f1"
+        ],
+        [
+          "JavaScript",
+          "JS",
+          "#f7df1e"
+        ],
+        [
+          "TypeScript",
+          "TS",
+          "#3178c6"
+        ],
+        [
+          "React",
+          "Re",
+          "#61dafb"
+        ],
+        [
+          "Vite",
+          "Vi",
+          "#a78bfa"
+        ],
+        [
+          "Tailwind",
+          "Tw",
+          "#38bdf8"
+        ]
+      ]
+    },
+    {
+      "group": "Backend & Data",
+      "items": [
+        [
+          "Firebase",
+          "Fb",
+          "#ffca28"
+        ],
+        [
+          "Supabase",
+          "Sb",
+          "#3ecf8e"
+        ],
+        [
+          "CF Workers",
+          "Wk",
+          "#f38020"
+        ],
+        [
+          "Node.js",
+          "No",
+          "#5fa04e"
+        ],
+        [
+          "Python",
+          "Py",
+          "#3776ab"
+        ],
+        [
+          "Kotlin",
+          "Kt",
+          "#7f52ff"
+        ]
+      ]
+    },
+    {
+      "group": "Infra & Tools",
+      "items": [
+        [
+          "Git",
+          "Gi",
+          "#f05032"
+        ],
+        [
+          "GitHub",
+          "GH",
+          "#e6edf7"
+        ],
+        [
+          "VS Code",
+          "VS",
+          "#0a84ff"
+        ],
+        [
+          "Cloudflare",
+          "CF",
+          "#f38020"
+        ],
+        [
+          "Backblaze B2",
+          "B2",
+          "#e21e29"
+        ],
+        [
+          "Netlify",
+          "Nf",
+          "#32e6e2"
+        ]
+      ]
+    },
+    {
+      "group": "AI & Automation",
+      "items": [
+        [
+          "Workers AI",
+          "AI",
+          "#22d3ee"
+        ],
+        [
+          "LLM tool calling",
+          "Fn",
+          "#38bdf8"
+        ],
+        [
+          "REST APIs",
+          "{}",
+          "#60a5fa"
+        ],
+        [
+          "GitHub Actions",
+          "GA",
+          "#2f81f7"
+        ],
+        [
+          "Agent skills",
+          "Ag",
+          "#818cf8"
+        ]
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "date": "Jan 2026",
+      "title": "Joined GitHub and started CodeForge",
+      "detail": "Learning in public through real projects"
+    },
+    {
+      "date": "Feb 2026",
+      "title": "First real app: Sermon Audio App",
+      "detail": "React + Firebase audio app for Palouse Fellowship"
+    },
+    {
+      "date": "Mar 2026",
+      "title": "Shipped PF Audio v1.0",
+      "detail": "First tagged release"
+    },
+    {
+      "date": "Jun 2026",
+      "title": "Started Centre Floor",
+      "detail": "Member and admin apps for a fitness studio"
+    },
+    {
+      "date": "Sep 2026",
+      "title": "Moneta Email Sync",
+      "detail": "Cloudflare Workers + Workers AI backend"
+    },
+    {
+      "date": "Oct 2026",
+      "title": "NEXUS OS prototype",
+      "detail": "Role-based school platform"
+    },
+    {
+      "date": "Nov 2026",
+      "title": "PayPilot",
+      "detail": "AI business dashboard for PayPal merchants"
+    },
+    {
+      "date": "Dec 2026",
+      "title": "Deep Seek, PF Audio v2.0, LaFon Page Studio",
+      "detail": "First open-source agent skill (MIT) and a website builder"
+    }
+  ],
+  "quotes": [
+    "Ship it, learn from it, make it better.",
+    "Real projects teach what tutorials can't.",
+    "Evidence first. Then the fix.",
+    "Small commits, steady progress.",
+    "Build the tool you wish existed.",
+    "Automate the boring parts, build the fun ones.",
+    "Every bug is a lesson with a stack trace.",
+    "Read the error message. Then read it again."
+  ]
+}

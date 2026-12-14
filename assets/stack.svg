@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="402" viewBox="0 0 880 402" role="img" aria-label="Tech stack — Frontend: HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind; Backend &amp; Data: Firebase, Supabase, CF Workers, Node.js, Python, Kotlin; Infra &amp; Tools: Git, GitHub, VS Code, Cloudflare, Backblaze B2, Netlify; AI &amp; Automation: Workers AI, LLM tool calling, REST APIs, GitHub Actions, Agent skills">
+<title>Tech stack — Frontend: HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind; Backend &amp; Data: Firebase, Supabase, CF Workers, Node.js, Python, Kotlin; Infra &amp; Tools: Git, GitHub, VS Code, Cloudflare, Backblaze B2, Netlify; AI &amp; Automation: Workers AI, LLM tool calling, REST APIs, GitHub Actions, Agent skills</title>
+<defs>
+    <linearGradient id="s-brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="s-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1530"/><stop offset="1" stop-color="#050814"/>
+    </linearGradient>
+    <pattern id="s-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1c2b52" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <filter id="s-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<rect x="0.5" y="0.5" width="879" height="401" rx="16" fill="url(#s-panel)" stroke="#1c2b52"/>
+<rect x="0.5" y="0.5" width="879" height="401" rx="16" fill="url(#s-grid)" opacity="0.5"/>
+<text x="34" y="44" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#22d3ee">FRONTEND</text>
+  <rect x="34" y="52" width="182" height="1.5" fill="url(#s-brand)" opacity="0.6"/>
+  
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.00s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(34 66)">
+    <rect width="32" height="32" rx="7.68" fill="#e34f26" fill-opacity="0.12" stroke="#e34f26" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#e34f26">H5</text>
+  </g>
+    <text x="76" y="87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">HTML</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.07s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(34 110)">
+    <rect width="32" height="32" rx="7.68" fill="#2965f1" fill-opacity="0.12" stroke="#2965f1" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#2965f1">C3</text>
+  </g>
+    <text x="76" y="131" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">CSS</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.14s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(34 154)">
+    <rect width="32" height="32" rx="7.68" fill="#f7df1e" fill-opacity="0.12" stroke="#f7df1e" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#f7df1e">JS</text>
+  </g>
+    <text x="76" y="175" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">JavaScript</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.21s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(34 198)">
+    <rect width="32" height="32" rx="7.68" fill="#3178c6" fill-opacity="0.12" stroke="#3178c6" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#3178c6">TS</text>
+  </g>
+    <text x="76" y="219" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">TypeScript</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.28s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(34 242)">
+    <rect width="32" height="32" rx="7.68" fill="#61dafb" fill-opacity="0.12" stroke="#61dafb" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#61dafb">Re</text>
+  </g>
+    <text x="76" y="263" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">React</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.35s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(34 286)">
+    <rect width="32" height="32" rx="7.68" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#a78bfa">Vi</text>
+  </g>
+    <text x="76" y="307" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Vite</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.42s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(34 330)">
+    <rect width="32" height="32" rx="7.68" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#38bdf8">Tw</text>
+  </g>
+    <text x="76" y="351" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Tailwind</text></g>
+<text x="244" y="44" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#22d3ee">BACKEND &amp; DATA</text>
+  <rect x="244" y="52" width="182" height="1.5" fill="url(#s-brand)" opacity="0.6"/>
+  <line x1="230" y1="28" x2="230" y2="382" stroke="#1c2b52"/>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.15s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(244 66)">
+    <rect width="32" height="32" rx="7.68" fill="#ffca28" fill-opacity="0.12" stroke="#ffca28" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#ffca28">Fb</text>
+  </g>
+    <text x="286" y="87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Firebase</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.22s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(244 110)">
+    <rect width="32" height="32" rx="7.68" fill="#3ecf8e" fill-opacity="0.12" stroke="#3ecf8e" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#3ecf8e">Sb</text>
+  </g>
+    <text x="286" y="131" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Supabase</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.29s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(244 154)">
+    <rect width="32" height="32" rx="7.68" fill="#f38020" fill-opacity="0.12" stroke="#f38020" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#f38020">Wk</text>
+  </g>
+    <text x="286" y="175" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">CF Workers</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.36s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(244 198)">
+    <rect width="32" height="32" rx="7.68" fill="#5fa04e" fill-opacity="0.12" stroke="#5fa04e" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#5fa04e">No</text>
+  </g>
+    <text x="286" y="219" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Node.js</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.43s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(244 242)">
+    <rect width="32" height="32" rx="7.68" fill="#3776ab" fill-opacity="0.12" stroke="#3776ab" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#3776ab">Py</text>
+  </g>
+    <text x="286" y="263" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Python</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.50s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(244 286)">
+    <rect width="32" height="32" rx="7.68" fill="#7f52ff" fill-opacity="0.12" stroke="#7f52ff" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#7f52ff">Kt</text>
+  </g>
+    <text x="286" y="307" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Kotlin</text></g>
+<text x="454" y="44" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#22d3ee">INFRA &amp; TOOLS</text>
+  <rect x="454" y="52" width="182" height="1.5" fill="url(#s-brand)" opacity="0.6"/>
+  <line x1="440" y1="28" x2="440" y2="382" stroke="#1c2b52"/>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.30s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(454 66)">
+    <rect width="32" height="32" rx="7.68" fill="#f05032" fill-opacity="0.12" stroke="#f05032" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#f05032">Gi</text>
+  </g>
+    <text x="496" y="87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Git</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.37s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(454 110)">
+    <rect width="32" height="32" rx="7.68" fill="#e6edf7" fill-opacity="0.12" stroke="#e6edf7" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#e6edf7">GH</text>
+  </g>
+    <text x="496" y="131" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">GitHub</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.44s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(454 154)">
+    <rect width="32" height="32" rx="7.68" fill="#0a84ff" fill-opacity="0.12" stroke="#0a84ff" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#0a84ff">VS</text>
+  </g>
+    <text x="496" y="175" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">VS Code</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.51s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(454 198)">
+    <rect width="32" height="32" rx="7.68" fill="#f38020" fill-opacity="0.12" stroke="#f38020" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#f38020">CF</text>
+  </g>
+    <text x="496" y="219" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Cloudflare</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.58s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(454 242)">
+    <rect width="32" height="32" rx="7.68" fill="#e21e29" fill-opacity="0.12" stroke="#e21e29" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#e21e29">B2</text>
+  </g>
+    <text x="496" y="263" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Backblaze B2</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.65s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(454 286)">
+    <rect width="32" height="32" rx="7.68" fill="#32e6e2" fill-opacity="0.12" stroke="#32e6e2" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#32e6e2">Nf</text>
+  </g>
+    <text x="496" y="307" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Netlify</text></g>
+<text x="664" y="44" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#22d3ee">AI &amp; AUTOMATION</text>
+  <rect x="664" y="52" width="182" height="1.5" fill="url(#s-brand)" opacity="0.6"/>
+  <line x1="650" y1="28" x2="650" y2="382" stroke="#1c2b52"/>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.45s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(664 66)">
+    <rect width="32" height="32" rx="7.68" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#22d3ee">AI</text>
+  </g>
+    <text x="706" y="87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Workers AI</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.52s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(664 110)">
+    <rect width="32" height="32" rx="7.68" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#38bdf8">Fn</text>
+  </g>
+    <text x="706" y="131" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">LLM tool calling</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.59s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(664 154)">
+    <rect width="32" height="32" rx="7.68" fill="#60a5fa" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#60a5fa">{}</text>
+  </g>
+    <text x="706" y="175" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">REST APIs</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.66s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(664 198)">
+    <rect width="32" height="32" rx="7.68" fill="#2f81f7" fill-opacity="0.12" stroke="#2f81f7" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#2f81f7">GA</text>
+  </g>
+    <text x="706" y="219" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">GitHub Actions</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.73s" dur="0.4s" fill="freeze"/>
+    <g transform="translate(664 242)">
+    <rect width="32" height="32" rx="7.68" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.55"/>
+    <text x="16" y="20.608" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.8" font-weight="700" fill="#818cf8">Ag</text>
+  </g>
+    <text x="706" y="263" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf7">Agent skills</text></g>
+</svg>

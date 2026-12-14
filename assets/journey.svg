@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="552" viewBox="0 0 880 552" role="img" aria-label="Developer journey — Jan 2026: Joined GitHub and started CodeForge; Feb 2026: First real app: Sermon Audio App; Mar 2026: Shipped PF Audio v1.0; Jun 2026: Started Centre Floor; Sep 2026: Moneta Email Sync; Oct 2026: NEXUS OS prototype; Nov 2026: PayPilot; Dec 2026: Deep Seek, PF Audio v2.0, LaFon Page Studio">
+<title>Developer journey — Jan 2026: Joined GitHub and started CodeForge; Feb 2026: First real app: Sermon Audio App; Mar 2026: Shipped PF Audio v1.0; Jun 2026: Started Centre Floor; Sep 2026: Moneta Email Sync; Oct 2026: NEXUS OS prototype; Nov 2026: PayPilot; Dec 2026: Deep Seek, PF Audio v2.0, LaFon Page Studio</title>
+<defs>
+    <linearGradient id="j-brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="j-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1530"/><stop offset="1" stop-color="#050814"/>
+    </linearGradient>
+    <pattern id="j-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1c2b52" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <filter id="j-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<rect x="0.5" y="0.5" width="879" height="551" rx="16" fill="url(#j-panel)" stroke="#1c2b52"/>
+
+<rect x="155" y="46" width="2" height="434" fill="url(#jl)"/>
+<defs><linearGradient id="jl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f81f7" stop-opacity="0.3"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.00s" dur="0.4s" fill="freeze"/>
+  <text x="130" y="51" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">Jan 2026</text>
+  
+  <circle cx="156" cy="46" r="6.5" fill="#050814" stroke="#2f81f7" stroke-width="2.5"/>
+  <text x="182" y="47" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#e6edf7">Joined GitHub and started CodeForge</text>
+  <text x="182" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b9bb4">Learning in public through real projects</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.12s" dur="0.4s" fill="freeze"/>
+  <text x="130" y="113" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">Feb 2026</text>
+  
+  <circle cx="156" cy="108" r="6.5" fill="#050814" stroke="#2f81f7" stroke-width="2.5"/>
+  <text x="182" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#e6edf7">First real app: Sermon Audio App</text>
+  <text x="182" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b9bb4">React + Firebase audio app for Palouse Fellowship</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.24s" dur="0.4s" fill="freeze"/>
+  <text x="130" y="175" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">Mar 2026</text>
+  
+  <circle cx="156" cy="170" r="6.5" fill="#050814" stroke="#2f81f7" stroke-width="2.5"/>
+  <text x="182" y="171" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#e6edf7">Shipped PF Audio v1.0</text>
+  <text x="182" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b9bb4">First tagged release</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.36s" dur="0.4s" fill="freeze"/>
+  <text x="130" y="237" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">Jun 2026</text>
+  
+  <circle cx="156" cy="232" r="6.5" fill="#050814" stroke="#2f81f7" stroke-width="2.5"/>
+  <text x="182" y="233" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#e6edf7">Started Centre Floor</text>
+  <text x="182" y="254" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b9bb4">Member and admin apps for a fitness studio</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.48s" dur="0.4s" fill="freeze"/>
+  <text x="130" y="299" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">Sep 2026</text>
+  
+  <circle cx="156" cy="294" r="6.5" fill="#050814" stroke="#2f81f7" stroke-width="2.5"/>
+  <text x="182" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#e6edf7">Moneta Email Sync</text>
+  <text x="182" y="316" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b9bb4">Cloudflare Workers + Workers AI backend</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.60s" dur="0.4s" fill="freeze"/>
+  <text x="130" y="361" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">Oct 2026</text>
+  
+  <circle cx="156" cy="356" r="6.5" fill="#050814" stroke="#2f81f7" stroke-width="2.5"/>
+  <text x="182" y="357" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#e6edf7">NEXUS OS prototype</text>
+  <text x="182" y="378" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b9bb4">Role-based school platform</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.72s" dur="0.4s" fill="freeze"/>
+  <text x="130" y="423" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">Nov 2026</text>
+  
+  <circle cx="156" cy="418" r="6.5" fill="#050814" stroke="#2f81f7" stroke-width="2.5"/>
+  <text x="182" y="419" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#e6edf7">PayPilot</text>
+  <text x="182" y="440" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b9bb4">AI business dashboard for PayPal merchants</text></g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.84s" dur="0.4s" fill="freeze"/>
+  <text x="130" y="485" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#8b9bb4">Dec 2026</text>
+  <circle cx="156" cy="480" r="12" fill="#22d3ee" opacity="0.25"><animate attributeName="r" values="7;14;7" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.45;0;0.45" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="156" cy="480" r="6.5" fill="#050814" stroke="#22d3ee" stroke-width="2.5"/>
+  <text x="182" y="481" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700" fill="#e6edf7">Deep Seek, PF Audio v2.0, LaFon Page Studio</text>
+  <text x="182" y="502" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b9bb4">First open-source agent skill (MIT) and a website builder</text></g>
+</svg>

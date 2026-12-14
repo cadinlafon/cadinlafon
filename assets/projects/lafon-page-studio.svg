@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-label="LaFon Page Studio: Drag-and-drop website builder that publishes static sites to Cloudflare's edge, with custom domains.">
+<title>LaFon Page Studio: Drag-and-drop website builder that publishes static sites to Cloudflare's edge, with custom domains.</title>
+<defs>
+    <linearGradient id="p-brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="p-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1530"/><stop offset="1" stop-color="#050814"/>
+    </linearGradient>
+    <pattern id="p-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1c2b52" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <filter id="p-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<rect x="0.5" y="0.5" width="479" height="249" rx="16" fill="url(#p-panel)" stroke="#1c2b52"/>
+<rect x="0.5" y="0.5" width="479" height="249" rx="16" fill="url(#p-grid)" opacity="0.5"/>
+
+<style>
+  .sweep{animation:sweep 7s ease-in-out 0.0s infinite}
+  @keyframes sweep{0%{transform:translateX(-160px);opacity:0}10%{opacity:1}60%{transform:translateX(480px);opacity:1}61%,100%{opacity:0}}
+  .pulse{animation:pulse 3.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.35}50%{opacity:.9}}
+</style>
+<clipPath id="pc"><rect width="480" height="250" rx="16"/></clipPath>
+<g clip-path="url(#pc)"><rect class="sweep" x="0" y="0" width="160" height="2" fill="url(#p-brand)"/></g>
+<circle class="pulse" cx="56" cy="56" r="34" fill="#22d3ee" opacity="0.4" filter="url(#p-glow)" fill-opacity="0.18"/>
+<g transform="translate(28 28)">
+    <rect width="56" height="56" rx="13.44" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.55"/>
+    <text x="28" y="36.064" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22.400000000000002" font-weight="700" fill="#22d3ee">PS</text>
+  </g>
+<text x="100" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#e6edf7">LaFon Page Studio</text>
+<text x="100" y="80" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#55658a">cadinlafon/lafon-web-studio</text>
+<g transform="translate(384.8 34)"><rect width="67.2" height="24" rx="12" fill="#0b2a3a" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <circle cx="13" cy="12" r="3.5" fill="#22d3ee" class="pulse"/>
+  <text x="38.6" y="16.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#22d3ee">Active</text></g>
+<text x="28" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#c3cee0">Drag-and-drop website builder that publishes</text>
+<text x="28" y="151" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#c3cee0">static sites to Cloudflare's edge, with custom</text>
+<text x="28" y="174" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#c3cee0">domains.</text>
+<g transform="translate(28 196)"><rect width="57.5" height="26" rx="13" fill="#0a1024" stroke="#1c2b52"/>
+      <text x="28.75" y="17.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b9bb4">React</text></g>
+<g transform="translate(93.5 196)"><rect width="95" height="26" rx="13" fill="#0a1024" stroke="#1c2b52"/>
+      <text x="47.5" y="17.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b9bb4">TypeScript</text></g>
+<g transform="translate(196.5 196)"><rect width="50" height="26" rx="13" fill="#0a1024" stroke="#1c2b52"/>
+      <text x="25" y="17.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b9bb4">Vite</text></g>
+<g transform="translate(254.5 196)"><rect width="95" height="26" rx="13" fill="#0a1024" stroke="#1c2b52"/>
+      <text x="47.5" y="17.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b9bb4">CF Workers</text></g>
+<g transform="translate(357.5 196)"><rect width="80" height="26" rx="13" fill="#0a1024" stroke="#1c2b52"/>
+      <text x="40" y="17.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b9bb4">Firebase</text></g>
+</svg>

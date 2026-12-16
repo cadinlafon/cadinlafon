@@ -57,7 +57,7 @@ I'm Cadin, a self-taught developer from Moscow, Idaho, building software under t
 <!-- PROJECTS:END -->
 
 <!-- SPOTLIGHT:START -->
-<p align="center"><sub><b>PROJECT OF THE DAY</b></sub><br><a href="https://github.com/cadinlafon/centre-floor-app"><b>Centre Floor</b></a> — Member and admin apps for a fitness studio: live video classes, recordings, video library and chat.</p>
+<p align="center"><sub><b>PROJECT OF THE DAY</b></sub><br><a href="https://github.com/cadinlafon/Moneta-Email-Sync"><b>Moneta Email Sync</b></a> — Cloudflare Worker that reads bank and payment emails and uses Workers AI to turn them into transactions.</p>
 <!-- SPOTLIGHT:END -->
 
 <details>
@@ -119,18 +119,18 @@ I'm Cadin, a self-taught developer from Moscow, Idaho, building software under t
 <table><tr>
 <td valign="top" width="62%"><b>Latest public commits</b>
 <ul>
+<li><a href="https://github.com/cadinlafon/cadinlafon.github.io/commit/b7d7aa952e3030f2f0570beb20d95ac4c12d40d8"><code>cadinlafon.github.io</code></a> Refactor HTML and CSS for improved structure <sub>· Dec 15, 2026</sub></li>
+<li><a href="https://github.com/cadinlafon/sermon-audio-app/commit/febdd1c3a30f5004c9db2e4b0d4e4be16a40692e"><code>sermon-audio-app</code></a> Keep Valley Covenant in PF's Firestore database under churches/vc/ <sub>· Dec 14, 2026</sub></li>
 <li><a href="https://github.com/cadinlafon/centre-floor-app/commit/98d1df45d53d02dda6bfecfbbccad0ec14a8b303"><code>centre-floor-app</code></a> Watch tab sits left of Class Chat; loading skeleton for the home banner <sub>· Dec 14, 2026</sub></li>
 <li><a href="https://github.com/cadinlafon/lafon-web-studio/commit/ac8fd8c1a79a64d4f4ed46fc87fbea43a7be2b53"><code>lafon-web-studio</code></a> Merge GitHub's initial commit (keep the full README) <sub>· Dec 14, 2026</sub></li>
-<li><a href="https://github.com/cadinlafon/sermon-audio-app/commit/57d5493799349556af97a36d25977adcb8f22c13"><code>sermon-audio-app</code></a> Release history for viewport + admin sidebar deploy <sub>· Dec 6, 2026</sub></li>
 <li><a href="https://github.com/cadinlafon/deep-seek-skill/commit/1c07e002e4f6ce23728d9916269f06e0ed4e6ea6"><code>deep-seek-skill</code></a> Fix gh skill install instructions to use a local clone <sub>· Dec 4, 2026</sub></li>
-<li><a href="https://github.com/cadinlafon/Moneta-Email-Sync/commit/2827bffa9738ab6cdaa21481dc2a65cdd4b008da"><code>Moneta-Email-Sync</code></a> Add license file for Moneta Email Sync <sub>· Nov 23, 2026</sub></li>
 </ul></td>
 <td valign="top" width="38%"><b>Latest releases</b>
 <ul>
 <li><a href="https://github.com/cadinlafon/sermon-audio-app/releases/tag/v2.0"><b>sermon-audio-app v2.0</b></a> Version 2.0  <sub>· Dec 4, 2026</sub></li>
 </ul></td>
 </tr></table>
-<p align="right"><sub>Refreshed Dec 14, 2026 by GitHub Actions</sub></p>
+<p align="right"><sub>Refreshed Dec 15, 2026 by GitHub Actions</sub></p>
 <!-- LATEST:END -->
 
 <img src="assets/separators/divider.svg" width="100%" alt="">
@@ -178,7 +178,7 @@ No certifications are listed yet. They'll appear here once earned.
 <br>
 
 <!-- QUOTE:START -->
-<p align="center"><i>“Real projects teach what tutorials can't.”</i></p>
+<p align="center"><i>“Small commits, steady progress.”</i></p>
 <!-- QUOTE:END -->
 
 <p align="center">

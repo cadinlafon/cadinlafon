@@ -57,7 +57,7 @@ I'm Cadin, a self-taught developer from Moscow, Idaho, building software under t
 <!-- PROJECTS:END -->
 
 <!-- SPOTLIGHT:START -->
-<p align="center"><sub><b>PROJECT OF THE DAY</b></sub><br><a href="https://github.com/cadinlafon/Moneta-Email-Sync"><b>Moneta Email Sync</b></a> — Cloudflare Worker that reads bank and payment emails and uses Workers AI to turn them into transactions.</p>
+<p align="center"><sub><b>PROJECT OF THE DAY</b></sub><br><a href="https://github.com/cadinlafon/deep-seek-skill"><b>Deep Seek</b></a> — Evidence-first code auditing skill for AI coding agents: maps, checks and verifies before it reports.</p>
 <!-- SPOTLIGHT:END -->
 
 <details>
@@ -119,18 +119,18 @@ I'm Cadin, a self-taught developer from Moscow, Idaho, building software under t
 <table><tr>
 <td valign="top" width="62%"><b>Latest public commits</b>
 <ul>
-<li><a href="https://github.com/cadinlafon/centre-floor-app/commit/b63f42f1006afb1bf4cd57cd037e4cd54c244c57"><code>centre-floor-app</code></a> Lock Élan Admin with Face ID, password or PIN, with an inactivity tim… <sub>· Dec 16, 2026</sub></li>
+<li><a href="https://github.com/cadinlafon/Moneta-Email-Sync/commit/89eb7efe19743a7a30987d98926a9a34633c5051"><code>Moneta-Email-Sync</code></a> Add MIT License to the project <sub>· Dec 16, 2026</sub></li>
+<li><a href="https://github.com/cadinlafon/centre-floor-app/commit/6e4c9b710f62b21fe0872af31487521d14ff3b14"><code>centre-floor-app</code></a> Add Microsoft Clarity to the member app <sub>· Dec 16, 2026</sub></li>
 <li><a href="https://github.com/cadinlafon/cadinlafon.github.io/commit/b7d7aa952e3030f2f0570beb20d95ac4c12d40d8"><code>cadinlafon.github.io</code></a> Refactor HTML and CSS for improved structure <sub>· Dec 15, 2026</sub></li>
 <li><a href="https://github.com/cadinlafon/sermon-audio-app/commit/febdd1c3a30f5004c9db2e4b0d4e4be16a40692e"><code>sermon-audio-app</code></a> Keep Valley Covenant in PF's Firestore database under churches/vc/ <sub>· Dec 14, 2026</sub></li>
 <li><a href="https://github.com/cadinlafon/lafon-web-studio/commit/ac8fd8c1a79a64d4f4ed46fc87fbea43a7be2b53"><code>lafon-web-studio</code></a> Merge GitHub's initial commit (keep the full README) <sub>· Dec 14, 2026</sub></li>
-<li><a href="https://github.com/cadinlafon/deep-seek-skill/commit/1c07e002e4f6ce23728d9916269f06e0ed4e6ea6"><code>deep-seek-skill</code></a> Fix gh skill install instructions to use a local clone <sub>· Dec 4, 2026</sub></li>
 </ul></td>
 <td valign="top" width="38%"><b>Latest releases</b>
 <ul>
 <li><a href="https://github.com/cadinlafon/sermon-audio-app/releases/tag/v2.0"><b>sermon-audio-app v2.0</b></a> Version 2.0  <sub>· Dec 4, 2026</sub></li>
 </ul></td>
 </tr></table>
-<p align="right"><sub>Refreshed Dec 16, 2026 by GitHub Actions</sub></p>
+<p align="right"><sub>Refreshed Dec 17, 2026 by GitHub Actions</sub></p>
 <!-- LATEST:END -->
 
 <img src="assets/separators/divider.svg" width="100%" alt="">
@@ -178,7 +178,7 @@ No certifications are listed yet. They'll appear here once earned.
 <br>
 
 <!-- QUOTE:START -->
-<p align="center"><i>“Small commits, steady progress.”</i></p>
+<p align="center"><i>“Build the tool you wish existed.”</i></p>
 <!-- QUOTE:END -->
 
 <p align="center">

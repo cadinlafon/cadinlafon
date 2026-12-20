@@ -57,7 +57,7 @@ I'm Cadin, a self-taught developer from Moscow, Idaho, building software under t
 <!-- PROJECTS:END -->
 
 <!-- SPOTLIGHT:START -->
-<p align="center"><sub><b>PROJECT OF THE DAY</b></sub><br><a href="https://github.com/cadinlafon/NexusOS"><b>NEXUS OS</b></a> — School platform where your role opens StudentOS or ClassroomOS, with Firebase sign-in.</p>
+<p align="center"><sub><b>PROJECT OF THE DAY</b></sub><br><a href="https://github.com/cadinlafon/lafondevstudios.github.io"><b>LaFon Dev Studios</b></a> — Website for LaFon Dev Studios, my independent studio for web apps, tools and automation.</p>
 <!-- SPOTLIGHT:END -->
 
 <details>
@@ -130,7 +130,7 @@ I'm Cadin, a self-taught developer from Moscow, Idaho, building software under t
 <li><a href="https://github.com/cadinlafon/sermon-audio-app/releases/tag/v2.0"><b>sermon-audio-app v2.0</b></a> Version 2.0  <sub>· Dec 4, 2026</sub></li>
 </ul></td>
 </tr></table>
-<p align="right"><sub>Refreshed Dec 19, 2026 by GitHub Actions</sub></p>
+<p align="right"><sub>Refreshed Dec 20, 2026 by GitHub Actions</sub></p>
 <!-- LATEST:END -->
 
 <img src="assets/separators/divider.svg" width="100%" alt="">
@@ -178,7 +178,7 @@ No certifications are listed yet. They'll appear here once earned.
 <br>
 
 <!-- QUOTE:START -->
-<p align="center"><i>“Every bug is a lesson with a stack trace.”</i></p>
+<p align="center"><i>“Read the error message. Then read it again.”</i></p>
 <!-- QUOTE:END -->
 
 <p align="center">

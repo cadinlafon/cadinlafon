@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-label="GitHub stats: 5 stars, 12 public repos, 24 followers, 228 contributions and 211 commits in the last year, current streak 0 days (best 3)">
-<title>GitHub stats: 5 stars, 12 public repos, 24 followers, 228 contributions and 211 commits in the last year, current streak 0 days (best 3)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-label="GitHub stats: 5 stars, 12 public repos, 23 followers, 228 contributions and 211 commits in the last year, current streak 0 days (best 3)">
+<title>GitHub stats: 5 stars, 12 public repos, 23 followers, 228 contributions and 211 commits in the last year, current streak 0 days (best 3)</title>
 <defs>
     <linearGradient id="st-brand" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#22d3ee"/>
@@ -32,7 +32,7 @@
 <g opacity="0"><animate attributeName="opacity" to="1" begin="0.2s" dur="0.5s" fill="freeze"/>
   <rect x="590.6666666666666" y="22" width="269.3" height="92" rx="12" fill="#0a1024" stroke="#1c2b52"/>
   <rect x="590.6666666666666" y="40" width="3" height="56" rx="1.5" fill="url(#st-brand)"/>
-  <text x="612.6666666666666" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="url(#st-brand)">24</text>
+  <text x="612.6666666666666" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="url(#st-brand)">23</text>
   
   <text x="612.6666666666666" y="98" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.2" fill="#8b9bb4">FOLLOWERS</text></g>
 <g opacity="0"><animate attributeName="opacity" to="1" begin="0.3s" dur="0.5s" fill="freeze"/>
@@ -52,5 +52,5 @@
   <rect x="590.6666666666666" y="148" width="3" height="56" rx="1.5" fill="url(#st-brand)"/>
   <text x="612.6666666666666" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="url(#st-brand)">0</text>
   <text x="842" y="180" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b9bb4">best 3</text>
-  <text x="612.6666666666666" y="206" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.2" fill="#8b9bb4">STREAK · DAYS</text></g><text x="440" y="252" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#55658a">Updated Dec 21, 2026 · live data from the GitHub API</text>
+  <text x="612.6666666666666" y="206" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.2" fill="#8b9bb4">STREAK · DAYS</text></g><text x="440" y="252" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#55658a">Updated Dec 22, 2026 · live data from the GitHub API</text>
 </svg>

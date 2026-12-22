@@ -57,7 +57,7 @@ I'm Cadin, a self-taught developer from Moscow, Idaho, building software under t
 <!-- PROJECTS:END -->
 
 <!-- SPOTLIGHT:START -->
-<p align="center"><sub><b>PROJECT OF THE DAY</b></sub><br><a href="https://github.com/cadinlafon/lafon-web-studio"><b>LaFon Page Studio</b></a> — Drag-and-drop website builder that publishes static sites to Cloudflare's edge, with custom domains.</p>
+<p align="center"><sub><b>PROJECT OF THE DAY</b></sub><br><a href="https://github.com/cadinlafon/centre-floor-app"><b>Centre Floor</b></a> — Member and admin apps for a fitness studio: live video classes, recordings, video library and chat.</p>
 <!-- SPOTLIGHT:END -->
 
 <details>
@@ -130,7 +130,7 @@ I'm Cadin, a self-taught developer from Moscow, Idaho, building software under t
 <li><a href="https://github.com/cadinlafon/sermon-audio-app/releases/tag/v2.0"><b>sermon-audio-app v2.0</b></a> Version 2.0  <sub>· Dec 4, 2026</sub></li>
 </ul></td>
 </tr></table>
-<p align="right"><sub>Refreshed Dec 21, 2026 by GitHub Actions</sub></p>
+<p align="right"><sub>Refreshed Dec 22, 2026 by GitHub Actions</sub></p>
 <!-- LATEST:END -->
 
 <img src="assets/separators/divider.svg" width="100%" alt="">
@@ -178,7 +178,7 @@ No certifications are listed yet. They'll appear here once earned.
 <br>
 
 <!-- QUOTE:START -->
-<p align="center"><i>“Ship it, learn from it, make it better.”</i></p>
+<p align="center"><i>“Real projects teach what tutorials can't.”</i></p>
 <!-- QUOTE:END -->
 
 <p align="center">
